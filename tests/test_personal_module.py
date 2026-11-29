@@ -31,26 +31,26 @@ class PersonalModuleTests(unittest.TestCase):
             content.index("DOMAIN-SUFFIX,qq.com,DIRECT"),
         )
 
-    def test_ai_policy_falls_back_to_builtin_proxy(self):
+    def test_ai_policy_uses_fixed_racknerd_exit(self):
         content = MODULE.read_text(encoding="utf-8")
         self.assertIn(
-            "Personal-AI = fallback,Personal-Oracle-AI,Personal-JP-SG-Auto,",
+            "Personal-AI = select,Personal-RackNerd",
             content,
         )
         self.assertIn("OpenAI/OpenAI.list,Personal-AI", content)
         self.assertNotIn("OpenAI/OpenAI.list,Personal-JP-SG-Auto", content)
 
-    def test_ai_fallback_excludes_hong_kong(self):
+    def test_fixed_exit_has_no_airport_or_direct_fallback(self):
         content = MODULE.read_text(encoding="utf-8")
         self.assertIn("Personal-Oracle-AI = fallback", content)
         self.assertIn("Personal-JP-SG-Auto,url=https://www.gstatic.com", content)
         ai = content[content.index("Personal-AI ="):content.index("Personal-YFSP =")]
         self.assertNotIn("Personal-HK-Auto", ai)
 
-    def test_muse_from_meta_uses_oracle_first(self):
+    def test_muse_from_meta_uses_racknerd(self):
         content = MODULE.read_text(encoding="utf-8")
         self.assertIn(
-            "Personal-Muse = fallback,Personal-Oracle-AI,Personal-JP-SG-Auto,",
+            "Personal-Muse = select,Personal-RackNerd",
             content,
         )
         muse_rules = content[content.index("# Muse from Meta") : content.index("# AI services")]
