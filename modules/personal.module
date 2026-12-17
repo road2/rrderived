@@ -71,17 +71,29 @@ DOMAIN-SUFFIX,cloud.microsoft,Personal-Microsoft
 DOMAIN-SUFFIX,static.microsoft,Personal-Microsoft
 DOMAIN-SUFFIX,usercontent.microsoft,Personal-Microsoft
 
-# WeChat, Tencent and payments
+# Tonghuashun quotes and search, including iWencai.
+DOMAIN-SUFFIX,10jqka.com.cn,DIRECT
+DOMAIN-SUFFIX,myhexin.com,DIRECT
+DOMAIN-SUFFIX,hexin.com.cn,DIRECT
+DOMAIN-SUFFIX,hexin.cn,DIRECT
+DOMAIN-SUFFIX,iwencai.com,DIRECT
+
+# WeChat, Tencent media, mini-program platform and payments.
 DOMAIN-SUFFIX,qq.com,DIRECT
-DOMAIN-SUFFIX,weixin.qq.com,DIRECT
 DOMAIN-SUFFIX,weixin.com,DIRECT
 DOMAIN-SUFFIX,weixinbridge.com,DIRECT
+DOMAIN-SUFFIX,wechat.com,DIRECT
+DOMAIN-SUFFIX,servicewechat.com,DIRECT
 DOMAIN-SUFFIX,gtimg.com,DIRECT
+DOMAIN-SUFFIX,gtimg.cn,DIRECT
 DOMAIN-SUFFIX,qpic.cn,DIRECT
+DOMAIN-SUFFIX,qlogo.cn,DIRECT
 DOMAIN-SUFFIX,tenpay.com,DIRECT
+DOMAIN-SUFFIX,wechatpay.com,DIRECT
 DOMAIN-SUFFIX,qcloud.com,DIRECT
 DOMAIN-SUFFIX,myqcloud.com,DIRECT
 DOMAIN-SUFFIX,tencent.com,DIRECT
+DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,DIRECT
 
 # News and media
 DOMAIN-SUFFIX,oeeee.com,DIRECT
